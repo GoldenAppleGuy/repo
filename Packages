@@ -473,6 +473,63 @@ SHA1: b8dd407bfb3d609778d51ee30241c9102386f9d9
 SHA256: 75330b2de53b2dd4b0d7c2452b6f60214fe4eb7a23cc08139bdcecdcb81358c4
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.confirmrotatereborn.json
 
+Package: com.goldenappleguy.confirmrotatereborn
+Name: ConfirmRotate Reborn
+Description: Asks before the screen rotates. A button appears, turned to the new orientation; tap it to rotate. A modern take on ConfirmRotate for iOS 15 to 26.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.confirmrotatereborn.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm
+Version: 1.1.2
+Installed-Size: 888
+Filename: debs/com.goldenappleguy.confirmrotatereborn_1.1.2_iphoneos-arm.deb
+Size: 88454
+MD5sum: 88a9ff1d6390c1c67b29a98b019773dd
+SHA1: 04cc97e1d5b785dadd676bea4083e3caf439ae98
+SHA256: 319c08531396941164dd6100c85f4200cb8119641b610e3ef73b1fb3de50a0bf
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.confirmrotatereborn.json
+
+Package: com.goldenappleguy.confirmrotatereborn
+Name: ConfirmRotate Reborn
+Description: Asks before the screen rotates. A button appears, turned to the new orientation; tap it to rotate. A modern take on ConfirmRotate for iOS 15 to 26.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.confirmrotatereborn.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Installed-Size: 888
+Filename: debs/com.goldenappleguy.confirmrotatereborn_1.1.2_iphoneos-arm64.deb
+Size: 88640
+MD5sum: ba1017a48f4e0e01ce4d4900ecfbd1b0
+SHA1: 9c8d99c3f7d5474f789a2f08c41f03b8abde9518
+SHA256: 10c0a4cfdc11d375491be7b6b6ec56629478eaf96b0573afdb94850218b9f833
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.confirmrotatereborn.json
+
+Package: com.goldenappleguy.confirmrotatereborn
+Name: ConfirmRotate Reborn
+Description: Asks before the screen rotates. A button appears, turned to the new orientation; tap it to rotate. A modern take on ConfirmRotate for iOS 15 to 26.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.confirmrotatereborn.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Installed-Size: 888
+Filename: debs/com.goldenappleguy.confirmrotatereborn_1.1.2_iphoneos-arm64e.deb
+Size: 88588
+MD5sum: 447caa35f53d8ec37242b89727f0ca58
+SHA1: b9f92c356754b9c8865eff49b501f7ac4cc039cc
+SHA256: 228fb8327aedab514c2b9d6b674fec7dc2ef2f3c280854c95e6f3e415ef4b21f
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.confirmrotatereborn.json
+
 Package: com.goldenappleguy.mull
 Name: Mull
 Description: Adds a short countdown before Messages sends a message and before Phone and FaceTime calls start, with a way to cancel each one.
