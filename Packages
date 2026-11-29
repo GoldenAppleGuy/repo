@@ -543,10 +543,10 @@ Architecture: iphoneos-arm
 Version: 1.2.0
 Installed-Size: 908
 Filename: debs/com.goldenappleguy.confirmrotatereborn_1.2.0_iphoneos-arm.deb
-Size: 94508
-MD5sum: 9a234bc77aec084150917c89f0aa87b3
-SHA1: 0e94390f3b90fdfc1d4b148ebe432c33868a9277
-SHA256: 53c1a16729b4845fd9b17ca74d1984ca8550f15705a30b10055b1c019a60f849
+Size: 94816
+MD5sum: 79814d76c77d579e628225db1bbe5003
+SHA1: 02b5f9ebf431679beb3f85aeaf603f3f2835d2fd
+SHA256: f29c2fac911709a2faf3a40ba8e6745e18eebc0030fcf116872fdd6db5b53236
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.confirmrotatereborn.json
 
 Package: com.goldenappleguy.confirmrotatereborn
@@ -562,10 +562,10 @@ Architecture: iphoneos-arm64
 Version: 1.2.0
 Installed-Size: 908
 Filename: debs/com.goldenappleguy.confirmrotatereborn_1.2.0_iphoneos-arm64.deb
-Size: 94484
-MD5sum: 5a063a9ab76ac8d285ad04394318830f
-SHA1: 5d8c38f75ed151699d6bc4749e18cdb49df5b032
-SHA256: c241e9b09fb06ab1fe6bad18aa4e26e6415486ab8ba91d5b71af2b2e57062e17
+Size: 95022
+MD5sum: 4cfaddd450219701c2799c9778977a4d
+SHA1: 1f06060d280fa30f54989ed7190351a0c82d1d76
+SHA256: 38aa2a6ce4d6617aeb3365551c05a054a2d97e84bd89d04d7605b7b4feb85e55
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.confirmrotatereborn.json
 
 Package: com.goldenappleguy.confirmrotatereborn
@@ -581,10 +581,10 @@ Architecture: iphoneos-arm64e
 Version: 1.2.0
 Installed-Size: 908
 Filename: debs/com.goldenappleguy.confirmrotatereborn_1.2.0_iphoneos-arm64e.deb
-Size: 94490
-MD5sum: 8c1d3815ff62f1e4f2ee04f07c130d15
-SHA1: 07cf07415c783806cf233b305471ae775e52113c
-SHA256: 65d89b82b193fca28987ef35b8b1d99472d02e431098aca3407f40830b5d312d
+Size: 94926
+MD5sum: a31d5846275eea42a646ee1cfd23422f
+SHA1: 278c7c01cd9b0134f1eeb98958bbfdaffb9248c9
+SHA256: f1c33d706870295d359d5abe6f681654058e67fa83dcfcafc391928d1e265d33
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.confirmrotatereborn.json
 
 Package: com.goldenappleguy.mull
