@@ -7,6 +7,7 @@ Add this source: **https://goldenappleguy.github.io/repo/**
 | Package | Source |
 | --- | --- |
 | ConfirmRotate Reborn | [GoldenAppleGuy/confirmrotate-reborn](https://github.com/GoldenAppleGuy/confirmrotate-reborn) |
+| Mixer | [GoldenAppleGuy/mixer](https://github.com/GoldenAppleGuy/mixer) |
 | Mull | [GoldenAppleGuy/mull](https://github.com/GoldenAppleGuy/mull) |
 | YTCommentBox | [GoldenAppleGuy/ytcommentbox](https://github.com/GoldenAppleGuy/ytcommentbox) |
 | YTHideProgress | [GoldenAppleGuy/ythideprogress](https://github.com/GoldenAppleGuy/ythideprogress) |
