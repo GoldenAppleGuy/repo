@@ -647,6 +647,66 @@ SHA1: c5394dd3f29caa2d5e08ba22163e2d8c15719ab1
 SHA256: c027f5ee63f75b34bc3eb67a8313357e2a6377d969a83ff654463ce73f635524
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
 
+Package: com.goldenappleguy.mixer
+Name: Mixer
+Description: A Control Center player with a page for every app playing audio, a per-app volume mixer, and apps that play at the same time.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.mixer.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Replaces: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 2240
+Filename: debs/com.goldenappleguy.mixer_1.0.1_iphoneos-arm.deb
+Size: 258494
+MD5sum: ab11c1a6462da89e1ff62b28510e3f4b
+SHA1: 84d927004f3ee119834313a210cbbc19217570b6
+SHA256: a7093e14e9d1a4e5dbe4925f4e4d017de06f9de8314cd8fc28b6b5f7c83c2846
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
+
+Package: com.goldenappleguy.mixer
+Name: Mixer
+Description: A Control Center player with a page for every app playing audio, a per-app volume mixer, and apps that play at the same time.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.mixer.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Replaces: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 2240
+Filename: debs/com.goldenappleguy.mixer_1.0.1_iphoneos-arm64.deb
+Size: 258836
+MD5sum: e58fdd1b944da4d6510c97f214b03684
+SHA1: 7167c16ae40eaad683eb3e970acb268950c90b1e
+SHA256: 12330ea388c1632b05a84651b7ee6dd7e7f33f64402fe810fdd9f11a3463fb2d
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
+
+Package: com.goldenappleguy.mixer
+Name: Mixer
+Description: A Control Center player with a page for every app playing audio, a per-app volume mixer, and apps that play at the same time.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.mixer.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Replaces: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 2240
+Filename: debs/com.goldenappleguy.mixer_1.0.1_iphoneos-arm64e.deb
+Size: 258632
+MD5sum: 27edf158be2c25258a2799aa929090c0
+SHA1: 22ce8aa82f6cc9fa14a13c10a8a0706627ecbc54
+SHA256: ff867c2972b4ce01280c825014711e948ef980c87b25dcbe508e1a34f32dd614
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
+
 Package: com.goldenappleguy.mull
 Name: Mull
 Description: Adds a short countdown before Messages sends a message and before Phone and FaceTime calls start, with a way to cancel each one.
@@ -1440,4 +1500,64 @@ Size: 83738
 MD5sum: 94ba1ef61eb0cc20e37ca5ba1fa23b7b
 SHA1: 5f6355954b2a764bfa26f29cf17f430d634c5032
 SHA256: 22d589ed54dc8ace09071879154fccafdf9076d6186dbd0d168f66f4f08bb8c0
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.zefyreborn.json
+
+Package: com.goldenappleguy.zefyreborn
+Name: Zefy Reborn
+Description: Lets Spotify act like the built-in music player. Press play in Control Center or open a Spotify link and music starts right away, and a command covers the rest.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.spotifyurlplay
+Replaces: com.goldenappleguy.spotifyurlplay
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.zefyreborn.png
+Architecture: iphoneos-arm
+Version: 1.0.4
+Installed-Size: 488
+Filename: debs/com.goldenappleguy.zefyreborn_1.0.4_iphoneos-arm.deb
+Size: 112390
+MD5sum: ec5fa4f37c920848ee06583764e118ad
+SHA1: b219df750a51323f3e141949554907393654f059
+SHA256: cd0ac2755d09560ab86e21ec8dfed956b5f29da2881e1a3e501576f3b3598e8a
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.zefyreborn.json
+
+Package: com.goldenappleguy.zefyreborn
+Name: Zefy Reborn
+Description: Lets Spotify act like the built-in music player. Press play in Control Center or open a Spotify link and music starts right away, and a command covers the rest.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.spotifyurlplay
+Replaces: com.goldenappleguy.spotifyurlplay
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.zefyreborn.png
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Installed-Size: 488
+Filename: debs/com.goldenappleguy.zefyreborn_1.0.4_iphoneos-arm64.deb
+Size: 112310
+MD5sum: f7319fd8f936a07bf6041f4f71812cd5
+SHA1: bc99499de0b4bdd18a072bf6740ea7ea7f0b79fc
+SHA256: c7d72d7ae4bee47edeaa262c89a3d321a26769ce970e33e2cfe9f8cbfaa35aaa
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.zefyreborn.json
+
+Package: com.goldenappleguy.zefyreborn
+Name: Zefy Reborn
+Description: Lets Spotify act like the built-in music player. Press play in Control Center or open a Spotify link and music starts right away, and a command covers the rest.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.spotifyurlplay
+Replaces: com.goldenappleguy.spotifyurlplay
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.zefyreborn.png
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Installed-Size: 488
+Filename: debs/com.goldenappleguy.zefyreborn_1.0.4_iphoneos-arm64e.deb
+Size: 85844
+MD5sum: 7855b05771c326be8d0bb66a800c3d50
+SHA1: fe5342846a2219159b88926dc4129a063422fbf9
+SHA256: fb88b0a5351713701c3577e5e30e4ffe6b8cf73c43ce4a3e436de9cff39fd7ee
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.zefyreborn.json
