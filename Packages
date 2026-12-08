@@ -661,10 +661,10 @@ Architecture: iphoneos-arm
 Version: 1.0.1
 Installed-Size: 2240
 Filename: debs/com.goldenappleguy.mixer_1.0.1_iphoneos-arm.deb
-Size: 258494
-MD5sum: ab11c1a6462da89e1ff62b28510e3f4b
-SHA1: 84d927004f3ee119834313a210cbbc19217570b6
-SHA256: a7093e14e9d1a4e5dbe4925f4e4d017de06f9de8314cd8fc28b6b5f7c83c2846
+Size: 259600
+MD5sum: 9e29edcdc59caa31a8bf63f8def4ec5a
+SHA1: 17cb15322e9b0bc7c6d6dc085c5fe2c33f6c8a28
+SHA256: 543e84db8923c05f4bcbd32c05a6012e952184ac2f96827a7ddb4003a54fcc41
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
 
 Package: com.goldenappleguy.mixer
@@ -681,10 +681,10 @@ Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 2240
 Filename: debs/com.goldenappleguy.mixer_1.0.1_iphoneos-arm64.deb
-Size: 258836
-MD5sum: e58fdd1b944da4d6510c97f214b03684
-SHA1: 7167c16ae40eaad683eb3e970acb268950c90b1e
-SHA256: 12330ea388c1632b05a84651b7ee6dd7e7f33f64402fe810fdd9f11a3463fb2d
+Size: 259654
+MD5sum: 8cfd675cf2030773913ec8f1116069f4
+SHA1: 6a1e0be94e325f89f218195331881973e265c295
+SHA256: 77137c4998e07c378253719917141f334fc1e1c738d6658ab02975ca625b8386
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
 
 Package: com.goldenappleguy.mixer
@@ -701,10 +701,10 @@ Architecture: iphoneos-arm64e
 Version: 1.0.1
 Installed-Size: 2240
 Filename: debs/com.goldenappleguy.mixer_1.0.1_iphoneos-arm64e.deb
-Size: 258632
-MD5sum: 27edf158be2c25258a2799aa929090c0
-SHA1: 22ce8aa82f6cc9fa14a13c10a8a0706627ecbc54
-SHA256: ff867c2972b4ce01280c825014711e948ef980c87b25dcbe508e1a34f32dd614
+Size: 259306
+MD5sum: 64da2d7c6384251dbfd4097693af09a3
+SHA1: c77f2e00837ef2d11ef87e1be82a2507302fd402
+SHA256: 54f11973e22f7c11bffc5fc553713519f4a6dd6a8fea141180c538d4d0c2a407
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
 
 Package: com.goldenappleguy.mull
