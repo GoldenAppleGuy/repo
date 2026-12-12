@@ -7,10 +7,10 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Jailbreak tweaks by GoldenAppleGuy
 MD5Sum:
- b1248cfa50a994f0894dffb340a13902 86009 Packages
- 37f73388ed0e18647a418609d2ba131f 10601 Packages.gz
- 788467cdfa5a51e20490aa2d3c1002e2 9705 Packages.bz2
+ 3d3a4d8ebfaad4a8e62bd48fe65d0997 90573 Packages
+ 58d6e9595e7525e953ddc0437097f21d 10947 Packages.gz
+ 037cf43d0bd3069b7f19bb0eac0c0d48 9918 Packages.bz2
 SHA256:
- fe5ece3ffa81e88850bb78294c1e5181173957b38740ade0082ba97e46ff70d6 86009 Packages
- 2ac152c0b14522b48f18b730dd45f61b1f9ccfe9dd92defec6dff3c9677ab08b 10601 Packages.gz
- 10da8f0c25bd6126fb591aaa61ab63bf4ba20ff7dca2d921aeee0af4731f7560 9705 Packages.bz2
+ 69e850bee80fd1643f53c4f8e450bd342724673a9e64cb6e2afeba47c78f82cd 90573 Packages
+ 8e9ae6d0e183b3bd548b0d9fbb8eac0ba25140cf910ea1e52f8027a5387d0a92 10947 Packages.gz
+ 4f0202884b3fb086901418943e6b4ee70f303f0f54eac3e34d385259dad5419a 9918 Packages.bz2
