@@ -1007,6 +1007,66 @@ SHA1: f1f39d4e9dc51e9deee963979c31720011f102f3
 SHA256: 90be0a3c20d15a6316bd48f84e3e1bbae6cdcaf9f8799ac143273d3f0ff1c903
 SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
 
+Package: com.goldenappleguy.mixer
+Name: Mixer
+Description: A Control Center player with a page for every app playing audio, a per-app volume mixer, and apps that play at the same time.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.mixer.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix, com.goldenappleguy.multiprobe (<< 9.0)
+Replaces: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Architecture: iphoneos-arm
+Version: 1.3.1
+Installed-Size: 3732
+Filename: debs/com.goldenappleguy.mixer_1.3.1_iphoneos-arm.deb
+Size: 488426
+MD5sum: e3932f0abc038f86422bf01052b5e7cf
+SHA1: 481e332bbd9a9a61e5cd340677c0a83540db18c1
+SHA256: bc21d20807d939467692961bcb2c1ca56bfa9ac5ee90ab1613a2b57bc1607a81
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
+
+Package: com.goldenappleguy.mixer
+Name: Mixer
+Description: A Control Center player with a page for every app playing audio, a per-app volume mixer, and apps that play at the same time.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.mixer.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix, com.goldenappleguy.multiprobe (<< 9.0)
+Replaces: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Architecture: iphoneos-arm64
+Version: 1.3.1
+Installed-Size: 3732
+Filename: debs/com.goldenappleguy.mixer_1.3.1_iphoneos-arm64.deb
+Size: 488782
+MD5sum: 16e9247212d8f3a6a91f8541ca40051d
+SHA1: 8e2fb9dff7fb41f809154ec08836c6a93834facd
+SHA256: 72839d598a71ee35f450480d1f76e9069b47f61078e8ff6532dbec64bd605230
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
+
+Package: com.goldenappleguy.mixer
+Name: Mixer
+Description: A Control Center player with a page for every app playing audio, a per-app volume mixer, and apps that play at the same time.
+Maintainer: GoldenAppleGuy
+Author: GoldenAppleGuy
+Icon: https://goldenappleguy.github.io/repo/icons/com.goldenappleguy.mixer.png
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Conflicts: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix, com.goldenappleguy.multiprobe (<< 9.0)
+Replaces: com.goldenappleguy.mediaswipe (<< 9.0), com.goldenappleguy.mediaswipe-app (<< 9.0), com.goldenappleguy.audioblend (<< 9.0), com.goldenappleguy.audioblendprobe15 (<< 9.0), com.goldenappleguy.audioblendprobe14 (<< 9.0), com.goldenappleguy.crdmix (<< 9.0), com.goldenappleguy.ccmediaprobe (<< 9.0), com.kingpuffdaddi.audiomix
+Architecture: iphoneos-arm64e
+Version: 1.3.1
+Installed-Size: 3732
+Filename: debs/com.goldenappleguy.mixer_1.3.1_iphoneos-arm64e.deb
+Size: 489162
+MD5sum: 578cd75cf19b6d5c60d152ae1b74f21d
+SHA1: 12df5c4a96abd75419ee77f66abe61a72dbe513a
+SHA256: 2116a93c3bb5d88a76d05ccc36fff3bb861edd98f4e908aeef4f68f764777a42
+SileoDepiction: https://goldenappleguy.github.io/repo/depictions/com.goldenappleguy.mixer.json
+
 Package: com.goldenappleguy.mull
 Name: Mull
 Description: Adds a short countdown before Messages sends a message and before Phone and FaceTime calls start, with a way to cancel each one.
